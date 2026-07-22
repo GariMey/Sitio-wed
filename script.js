@@ -1,60 +1,34 @@
-// Funcionalidad de cuenta regresiva
-function startCountdown() {
-    let days = 0;
-    let hours = 11;
-    let minutes = 7;
-    let seconds = 55;
+// Simple live countdown starting from the values shown in the design (102d 03h 38m 43s)
+let total = ((102 * 24 + 3) * 60 + 38) * 60 + 43;
+const d = document.getElementById('days');
+const h = document.getElementById('hours');
+const m = document.getElementById('mins');
+const s = document.getElementById('secs');
 
-    const daysEl = document.getElementById('days');
-    const hoursEl = document.getElementById('hours');
-    const minutesEl = document.getElementById('minutes');
-    const secondsEl = document.getElementById('seconds');
-
-    function updateTimer() {
-        seconds--;
-        if (seconds < 0) {
-            seconds = 59;
-            minutes--;
-        }
-        if (minutes < 0) {
-            minutes = 59;
-            hours--;
-        }
-        if (hours < 0) {
-            hours = 23;
-            days--;
-        }
-        if (days < 0) {
-            days = 0;
-            hours = 0;
-            minutes = 0;
-            seconds = 0;
-        }
-
-        daysEl.textContent = String(days).padStart(2, '0');
-        hoursEl.textContent = String(hours).padStart(2, '0');
-        minutesEl.textContent = String(minutes).padStart(2, '0');
-        secondsEl.textContent = String(seconds).padStart(2, '0');
-    }
-
-    setInterval(updateTimer, 1000);
+function pad(n) {
+    return n.toString().padStart(2, '0');
 }
 
-// Iniciar cuando la página cargue
-document.addEventListener('DOMContentLoaded', startCountdown);
+function render() {
+    let t = total;
+    const days = Math.floor(t / 86400);
+    t -= days * 86400;
+    const hrs = Math.floor(t / 3600);
+    t -= hrs * 3600;
+    const mins = Math.floor(t / 60);
+    t -= mins * 60;
+    const secs = t;
 
-// Efecto de parallax en el hover del mouse
-document.querySelector('.countdown-card')?.addEventListener('mousemove', (e) => {
-    const rect = e.currentTarget.getBoundingClientRect();
-    const x = e.clientX - rect.left;
-    const y = e.clientY - rect.top;
-    const centerX = rect.width / 2;
-    const centerY = rect.height / 2;
-    const rotateX = (y - centerY) / 20;
-    const rotateY = (centerX - x) / 20;
-    e.currentTarget.style.transform = `perspective(800px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
-});
+    d.textContent = days;
+    h.textContent = pad(hrs);
+    m.textContent = pad(mins);
+    s.textContent = pad(secs);
+}
 
-document.querySelector('.countdown-card')?.addEventListener('mouseleave', (e) => {
-    e.currentTarget.style.transform = 'perspective(800px) rotateX(0deg) rotateY(0deg) scale(1)';
-});
+render();
+setInterval(() => {
+    if (total > 0) {
+        total--;
+        render();
+    }
+}, 1000);

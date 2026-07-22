@@ -3,97 +3,368 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Easy NFT - Crea y Vende NFTs</title>
+    <title>Easy Create & Sell Extraordinary NFT's</title>
     <link rel="stylesheet" href="estilo.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="container">
-        <!-- Sección Hero -->
-        <section class="hero">
-            <!-- Columna Izquierda: Texto -->
-            <div class="hero-content">
-                <div class="badge">🎨 NFT Marketplace</div>
-                <h1 class="hero-title">
-                    Easy Create & Sell <br>
-                    <span class="gradient-text">Extraordinary NFT's</span>
-                </h1>
-                <p class="hero-description">
-                    It is a long established fact that a reader will distracted by the readable content of a page when looking at its layout.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#" class="btn btn-primary">Get Easy Access</a>
-                    <a href="#" class="btn btn-secondary">Learn More →</a>
+
+   <body>
+
+    <header class="topbar">
+        
+        <div class="logo">
+            <img src="media/logo.png" alt="NFTify Logo">
+        </div>
+
+        <nav class="main-nav">
+            <a href="#" class="nav-link active">Home</a>
+            <a href="#" class="nav-link">Pages <span class="chevron">▾</span></a>
+            <a href="#" class="nav-link">NFT Marketplace</a>
+            <a href="#" class="nav-link">Activity</a>
+            <a href="#" class="nav-link">Blog</a>
+        </nav>
+
+        <div class="header-actions">
+            <input type="text" class="search-input" placeholder="Search …">
+            <a href="#" class="social-icon" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="white"><path d="M13 22v-9h3l1-4h-4V6.5C13 5.3 13.4 4.5 15 4.5h2V1.1C16.6 1 15.5 1 14.4 1 11.5 1 9.5 2.7 9.5 5.8V9H6v4h3.5v9H13z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="white"><path d="M12 2c2.7 0 3.1 0 4.1.1 1 .1 1.7.2 2.3.5.6.3 1.1.6 1.6 1.1.5.5.8 1 1.1 1.6.3.6.4 1.3.5 2.3.1 1 .1 1.4.1 4.1s0 3.1-.1 4.1c-.1 1-.2 1.7-.5 2.3-.3.6-.6 1.1-1.1 1.6-.5.5-1 .8-1.6 1.1-.6.3-1.3.4-2.3.5-1 .1-1.4.1-4.1.1s-3.1 0-4.1-.1c-1-.1-1.7-.2-2.3-.5-.6-.3-1.1-.6-1.6-1.1-.5-.5-.8-1-1.1-1.6-.3-.6-.4-1.3-.5-2.3C2 15.1 2 14.7 2 12s0-3.1.1-4.1c.1-1 .2-1.7.5-2.3.3-.6.6-1.1 1.1-1.6.5-.5 1-.8 1.6-1.1.6-.3 1.3-.4 2.3-.5C8.9 2 9.3 2 12 2zm0 1.8c-2.6 0-2.9 0-4 .1-.8 0-1.3.2-1.6.3-.4.1-.7.3-1 .6-.3.3-.5.6-.6 1-.1.3-.2.8-.3 1.6-.1 1.1-.1 1.4-.1 4s0 2.9.1 4c0 .8.2 1.3.3 1.6.1.4.3.7.6 1 .3.3.6.5 1 .6.3.1.8.2 1.6.3 1.1.1 1.4.1 4 .1s2.9 0 4-.1c.8 0 1.3-.2 1.6-.3.4-.1.7-.3 1-.6.3-.3.5-.6.6-1 .1-.3.2-.8.3-1.6.1-1.1.1-1.4.1-4s0-2.9-.1-4c0-.8-.2-1.3-.3-1.6-.1-.4-.3-.7-.6-1-.3-.3-.6-.5-1-.6-.3-.1-.8-.2-1.6-.3-1.1-.1-1.4-.1-4-.1zm0 3a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/></svg>
+            </a>
+        </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="hero-text">
+                <h1>Easy Create &amp; Sell Extraordinary NFT&rsquo;s</h1>
+                <a href="#" class="hero-cta">Get Easy Access</a>
+            </div>
+
+            <div class="hero-art">
+                <div class="arch arch-1"><img src="media/1.png" alt="NFT artwork 1" onerror="this.onerror=null;this.src='media/1.jpg';"></div>
+                
+        </div>
+
+        <div class="yellow-peek"></div>
+    </section>
+
+    <!-- ============ COUNTDOWN SECTION ============ -->
+    <section class="countdown-section">
+
+        <div class="yellow-card">
+            
+            <div class="yellow-card-left">
+                <h2>Remaining Time</h2>
+                <p>It is a long established fact that a reader will distracted.</p>
+                <div class="timer">
+                    <div class="time-block"><span id="days">102</span><label>Days</label></div>
+                    <div class="time-block"><span id="hours">03</span><label>Hrs</label></div>
+                    <div class="time-block"><span id="mins">38</span><label>Min</label></div>
+                    <div class="time-block"><span id="secs">43</span><label>Sec</label></div>
                 </div>
             </div>
 
-            <!-- Columna Derecha: Imágenes y Cuenta Regresiva -->
-            <div class="hero-right">
-                <!-- Galería de imágenes -->
-                <div class="image-gallery">
-                    <div class="gallery-grid">
-                        <div class="gallery-item item-1">
-                            <img src="3.jpg" alt="NFT 3">
-                        </div>
-                        <div class="gallery-item item-2">
-                            <img src="4.jpg" alt="NFT 4">
-                        </div>
-                        <div class="gallery-item item-3">
-                            <img src="5.jpg" alt="NFT 5">
-                        </div>
-                    </div>
-                </div>
+            <div class="avatars">
+                <div class="avatar"><img src="media/2.png" alt="Avatar 1" onerror="this.onerror=null;this.src='media/2.jpg';"></div>
+                <div class="avatar"><img src="media/3.png" alt="Avatar 2" onerror="this.onerror=null;this.src='media/3.jpg';"></div>
+                <div class="avatar"><img src="media/4.png" alt="Avatar 3" onerror="this.onerror=null;this.src='media/4.jpg';"></div>
+            </div>
+        </div>
+    </section>
 
-                <!-- Cuadro de Cuenta Regresiva -->
-                <div class="countdown-card">
-                    <h3 class="countdown-title">Remaining Time</h3>
-                    <div class="countdown-timer">
-                        <div class="time-unit">
-                            <span class="time-number" id="days">00</span>
-                            <span class="time-label">Days</span>
-                        </div>
-                        <div class="time-unit">
-                            <span class="time-number" id="hours">11</span>
-                            <span class="time-label">Hours</span>
-                        </div>
-                        <div class="time-unit">
-                            <span class="time-number" id="minutes">07</span>
-                            <span class="time-label">Minutes</span>
-                        </div>
-                        <div class="time-unit">
-                            <span class="time-number" id="seconds">55</span>
-                            <span class="time-label">Seconds</span>
-                        </div>
-                    </div>
-                    <div class="countdown-footer">
-                        <span class="brand">TemplateMonster</span>
-                    </div>
+    
+    <!-- ============ TOP CREATORS SECTION ============ -->
+    <main class="creators-section">
+        <h1 class="section-title">Top Creators</h1>
+        <p class="section-subtitle">Contrary to popular belief, Ipsum is not simply text</p>
+
+        <div class="creators-grid">
+
+            <div class="creator-card">
+                <img src="media/do-img-01.jpg" alt="Doodles_4" class="avatar">
+                <div class="creator-info">
+                    <span class="username">@Doodles_4</span>
+                    <span class="items">12 Items</span>
                 </div>
             </div>
-        </section>
 
-        <!-- Sección de Características -->
-        <section class="features">
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">🚀</div>
-                    <h3>Instant Minting</h3>
-                    <p>Create your NFTs in seconds with our easy-to-use platform.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">💰</div>
-                    <h3>Low Fees</h3>
-                    <p>Enjoy the lowest transaction fees in the NFT marketplace.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🔒</div>
-                    <h3>Secure & Safe</h3>
-                    <p>Your digital assets are protected with blockchain technology.</p>
+            <div class="creator-card">
+                <img src="https://i.pravatar.cc/150?img=12" alt="Fox_Fram" class="avatar">
+                <div class="creator-info">
+                    <span class="username">@Fox_Fram</span>
+                    <span class="items">08 Items</span>
                 </div>
             </div>
-        </section>
+
+            <div class="creator-card">
+                <img src="https://i.pravatar.cc/150?img=33" alt="Cools_55" class="avatar">
+                <div class="creator-info">
+                    <span class="username">@Cools_55</span>
+                    <span class="items">06 Items</span>
+                </div>
+            </div>
+
+            <div class="creator-card">
+                <img src="https://i.pravatar.cc/150?img=51" alt="Digita-22" class="avatar">
+                <div class="creator-info">
+                    <span class="username">@Digita-22</span>
+                    <span class="items">10 Items</span>
+                </div>
+            </div>
+
+            <div class="creator-card">
+                <img src="media/wa-04.jpg" alt="Walk_at" class="avatar">
+                <div class="creator-info">
+                    <span class="username">@Walk_at</span>
+                    <span class="items">18 Items</span>
+                </div>
+            </div>
+
+            <div class="creator-card">
+                <img src="media/pa-03.jpg" alt="Phor_art" class="avatar">
+                <div class="creator-info">
+                    <span class="username">@Phor_art</span>
+                    <span class="items">02 Items</span>
+                </div>
+            </div>
+
+            <div class="creator-card">
+                <img src="media/gl-img-02.jpg" alt="glor_le" class="avatar">
+                <div class="creator-info">
+                    <span class="username">@glor_le</span>
+                    <span class="items">08 Items</span>
+                </div>
+            </div>
+
+            <div class="creator-card">
+                <img src="https://i.pravatar.cc/150?img=60" alt="555_art" class="avatar">
+                <div class="creator-info">
+                    <span class="username">@555_art</span>
+                    <span class="items">01 Items</span>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <button class="chat-button" aria-label="Abrir chat">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+    </button>
+
+    <!-- ===================== DISCOVER SECTION ===================== -->
+    <section class="discover" id="inicio">
+        <div class="discover-texto">
+            <h1>Discover, Collect &amp; Sell<br />Extraordinary NFTs</h1>
+
+            <p>
+                It is a long established fact that a reader will be distracted
+                by the content of a page when looking at its layout.
+            </p>
+            <p>
+                It is a long established fact that a reader will be distracted
+                by the readable content of a page when looking at its layout.
+                The point of using Lorem Ipsum is that
+            </p>
+
+            <button class="boton-cta">Read More</button>
+        </div>
+
+        <div class="discover-imagen">
+            <div class="resplandor"></div>
+
+            <!-- Imagen del personaje -->
+            <img src="personaje.jpg" class="personaje" alt="Personaje NFT" onerror="this.style.display='none'; this.parentElement.innerHTML += '<div class=\'personaje-placeholder\' style=\'position:relative;z-index:1;font-size:8rem;display:flex;align-items:center;justify-content:center;\'>🦊</div>'">
+
+            <div class="chatbot">
+                <div class="chatbot-cabecera">
+                    <img src="personaje.jpg" class="chatbot-avatar" alt="Avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2226%22 height=%2226%22 viewBox=%220 0 26 26%22%3E%3Ccircle cx=%2213%22 cy=%2213%22 r=%2213%22 fill=%22%23f7c948%22/%3E%3Ctext x=%2213%22 y=%2218%22 text-anchor=%22middle%22 font-size=%2214%22 fill=%22%2317171a%22%3E🤖%3C/text%3E%3C/svg%3E'">
+                    <span class="chatbot-nombre">Monster Bot</span>
+                    <button class="chatbot-cerrar" aria-label="Cerrar chat">✕</button>
+                </div>
+                <div class="chatbot-mensaje">Hi! What can I do for you?</div>
+            </div>
+        </div>
+    </section>
+
+  <!-- ===================== NFT MARKETPLACE ===================== -->
+  <section class="marketplace" id="marketplace">
+    <div class="titulo-seccion">
+      <span class="eyebrow">Explorar</span>
+      <h2>NFT Marketplace</h2>
+      <p>Descubrí piezas digitales únicas, verificadas y listas para coleccionar.</p>
     </div>
+
+    <div class="grilla-nft">
+      <article class="tarjeta-nft">
+        <div class="tarjeta-nft__imagen tarjeta-nft__imagen--1">
+          <img src="media/lobo1.png" alt="Neon Fox #014" />
+        </div>
+        <div class="tarjeta-nft__info">
+          <h3>Neon Fox #014</h3>
+          <div class="tarjeta-nft__precio">
+            <span>Precio actual</span>
+            <strong>2.4 ETH</strong>
+          </div>
+          <button class="boton-secundario">Place a bid</button>
+        </div>
+      </article>
+
+      <article class="tarjeta-nft">
+        <div class="tarjeta-nft__imagen tarjeta-nft__imagen--2">
+          <img src="media/lobo2.jpg" alt="Crimson Wolf #027" />
+        </div>
+        <div class="tarjeta-nft__info">
+          <h3>Crimson Wolf #027</h3>
+          <div class="tarjeta-nft__precio">
+            <span>Precio actual</span>
+            <strong>1.8 ETH</strong>
+          </div>
+          <button class="boton-secundario">Place a bid</button>
+        </div>
+      </article>
+
+      <article class="tarjeta-nft">
+        <div class="tarjeta-nft__imagen tarjeta-nft__imagen--3">
+          <img src="media/lobo3.jpg" alt="Golden Raccoon #003" />
+        </div>
+        <div class="tarjeta-nft__info">
+          <h3>Golden Raccoon #003</h3>
+          <div class="tarjeta-nft__precio">
+            <span>Precio actual</span>
+            <strong>3.1 ETH</strong>
+          </div>
+          <button class="boton-secundario">Place a bid</button>
+        </div>
+      </article>
+
+      <article class="tarjeta-nft">
+        <div class="tarjeta-nft__imagen tarjeta-nft__imagen--4"></div>
+        <div class="tarjeta-nft__info">
+          <h3>Violet Owl #041</h3>
+          <div class="tarjeta-nft__precio">
+            <span>Precio actual</span>
+            <strong>0.9 ETH</strong>
+          </div>
+          <button class="boton-secundario">Place a bid</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+ 
+    <!-- ===================== ACTIVITY ===================== -->
+    <section class="activity" id="activity">
+        <div class="titulo-seccion">
+            <span class="eyebrow">Historial</span>
+            <h2>Activity</h2>
+            <p>Seguí las últimas ventas, ofertas y transferencias de la comunidad.</p>
+        </div>
+
+        <div class="tabla-activity">
+            <div class="tabla-activity__fila tabla-activity__fila--cabecera">
+                <span>Item</span>
+                <span>Evento</span>
+                <span>Precio</span>
+                <span>De</span>
+                <span>Para</span>
+                <span>Fecha</span>
+            </div>
+
+            <div class="tabla-activity__fila">
+                <span class="item-nombre">Neon Fox #014</span>
+                <span><span class="badge badge--venta">Venta</span></span>
+                <span>2.4 ETH</span>
+                <span>@sombra_02</span>
+                <span>@ceibas_nft</span>
+                <span>Hace 2 h</span>
+            </div>
+            <div class="tabla-activity__fila">
+                <span class="item-nombre">Crimson Wolf #027</span>
+                <span><span class="badge badge--oferta">Oferta</span></span>
+                <span>1.6 ETH</span>
+                <span>@luna_arte</span>
+                <span>@sombra_02</span>
+                <span>Hace 5 h</span>
+            </div>
+            <div class="tabla-activity__fila">
+                <span class="item-nombre">Golden Raccoon #003</span>
+                <span><span class="badge badge--transferencia">Transferencia</span></span>
+                <span>—</span>
+                <span>@ceibas_nft</span>
+                <span>@mkt_cr</span>
+                <span>Ayer</span>
+            </div>
+            <div class="tabla-activity__fila">
+                <span class="item-nombre">Violet Owl #041</span>
+                <span><span class="badge badge--venta">Venta</span></span>
+                <span>0.9 ETH</span>
+                <span>@mkt_cr</span>
+                <span>@luna_arte</span>
+                <span>Hace 2 días</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== BLOG ===================== -->
+    <section class="blog" id="blog">
+        <div class="titulo-seccion">
+            <span class="eyebrow">Novedades</span>
+            <h2>Blog</h2>
+            <p>Noticias, guías y análisis del mundo de los coleccionables digitales.</p>
+        </div>
+
+        <div class="grilla-blog">
+            <article class="tarjeta-blog">
+                <div class="tarjeta-blog__imagen tarjeta-blog__imagen--1">
+                    <div style="display:flex;align-items:center;justify-content:center;height:100%;font-size:3rem;color:white;background:linear-gradient(135deg,#e0552b,#7a1f10);border-radius:16px;">📚</div>
+                </div>
+                <span class="tarjeta-blog__categoria">Guías</span>
+                <h3>Cómo verificar la autenticidad de un NFT antes de comprar</h3>
+                <span class="tarjeta-blog__fecha">18 de julio, 2026</span>
+            </article>
+
+            <article class="tarjeta-blog">
+                <div class="tarjeta-blog__imagen tarjeta-blog__imagen--2">
+                    <div style="display:flex;align-items:center;justify-content:center;height:100%;font-size:3rem;color:white;background:linear-gradient(135deg,#6a3fbf,#2b2b73);border-radius:16px;">📈</div>
+                </div>
+                <span class="tarjeta-blog__categoria">Mercado</span>
+                <h3>Tres colecciones que están creciendo esta semana</h3>
+                <span class="tarjeta-blog__fecha">15 de julio, 2026</span>
+            </article>
+
+            <article class="tarjeta-blog">
+                <div class="tarjeta-blog__imagen tarjeta-blog__imagen--3">
+                    <div style="display:flex;align-items:center;justify-content:center;height:100%;font-size:3rem;color:white;background:linear-gradient(135deg,#2fae8f,#1f6f5c);border-radius:16px;">🎙️</div>
+                </div>
+                <span class="tarjeta-blog__categoria">Comunidad</span>
+                <h3>Entrevista con los creadores detrás de Neon Fox</h3>
+                <span class="tarjeta-blog__fecha">10 de julio, 2026</span>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="footer__marca">
+            <span class="logo-icon">🦊</span>
+            <span>nfti's</span>
+        </div>
+        <p>© 2026 nfti's — Proyecto de curso, Colegio Universitario de Cartago.</p>
+        <div class="footer__redes">
+            <a href="#" class="icono-social" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.25-1.5 1.55-1.5H17V3.6c-.3-.04-1.3-.12-2.45-.12-2.43 0-4.1 1.48-4.1 4.2v2.3H7.7V13h2.75v8h3.05z"/></svg>
+            </a>
+            <a href="#" class="icono-social" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 8.6a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm0 5.6a2.2 2.2 0 1 1 0-4.4 2.2 2.2 0 0 1 0 4.4zm5.6-5.75a.8.8 0 1 1-1.6 0 .8.8 0 0 1 1.6 0zM12 4.9c2.1 0 2.36 0 3.19.05.77.03 1.19.16 1.47.27.37.14.63.32.9.6.28.27.46.53.6.9.11.28.24.7.27 1.47.04.83.05 1.09.05 3.19s0 2.36-.05 3.19c-.03.77-.16 1.19-.27 1.47-.14.37-.32.63-.6.9-.27.28-.53.46-.9.6-.28.11-.7.24-1.47.27-.83.04-1.09.05-3.19.05s-2.36 0-3.19-.05c-.77-.03-1.19-.16-1.47-.27-.37-.14-.63-.32-.9-.6a2.4 2.4 0 0 1-.6-.9c-.11-.28-.24-.7-.27-1.47C4.9 14.36 4.9 14.1 4.9 12s0-2.36.05-3.19c.03-.77.16-1.19.27-1.47.14-.37.32-.63.6-.9.27-.28.53-.46.9-.6.28-.11.7-.24 1.47-.27C9.64 4.9 9.9 4.9 12 4.9zM12 3c-2.14 0-2.41 0-3.25.05-.84.04-1.42.17-1.92.37-.52.2-.96.47-1.4.91-.44.44-.71.88-.91 1.4-.2.5-.33 1.08-.37 1.92C4.1 8.59 4.1 8.86 4.1 11s0 2.41.05 3.25c.04.84.17 1.42.37 1.92.2.52.47.96.91 1.4.44.44.88.71 1.4.91.5.2 1.08.33 1.92.37.84.05 1.11.05 3.25.05s2.41 0 3.25-.05c.84-.04 1.42-.17 1.92-.37.52-.2.96-.47 1.4-.91.44-.44.71-.88.91-1.4.2-.5.33-1.08.37-1.92.05-.84.05-1.11.05-3.25s0-2.41-.05-3.25c-.04-.84-.17-1.42-.37-1.92-.2-.52-.47-.96-.91-1.4a3.9 3.9 0 0 0-1.4-.91c-.5-.2-1.08-.33-1.92-.37C14.41 3 14.14 3 12 3z"/></svg>
+            </a>
+        </div>
+    </footer>
+
 
     <script src="script.js"></script>
 </body>
